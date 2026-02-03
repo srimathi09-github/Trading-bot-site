@@ -1,0 +1,6 @@
+2026-02-03 11:09:47,606 | INFO | REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-02-03 11:09:48,987 | ERROR | ERROR: APIError(code=-2014): API-key format invalid.
+2026-02-03 12:52:09,160 | INFO | REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-02-03 12:52:10,591 | ERROR | ERROR: APIError(code=-2014): API-key format invalid.
+2026-02-03 14:14:43,228 | INFO | REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-02-03 14:14:43,228 | INFO | RESPONSE: {'orderId': 999999, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': '42000.00', 'type': 'MARKET', 'side': 'BUY'}
